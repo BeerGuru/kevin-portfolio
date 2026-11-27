@@ -260,8 +260,8 @@ window.PORTFOLIO_CONTENT = {
       "work": {
         "cases": [
           "research",
-          "fcc-labels",
-          "netmax"
+          "satellite-to-device",
+          "fcc-labels"
         ]
       }
     }
