@@ -229,6 +229,7 @@ window.PORTFOLIO_CONTENT = {
         "resumeHref": "Avis-Kevin-Trayner-resume.pdf"
       },
       "hero": {
+        "headline": "Senior Product Designer, grounded in research, making complex enterprise ecosystems into clear, human-centered experiences.",
         "subheadHtml": "<ul><li><b>Use research, prototyping, early testing and iteration to incrementally improve, then revamp our mobile plans architecture.</b></li><li><b>Partner with business, developers, designers, CX, and legal from high level vision to detailed design experience across multiple channels, products and teams.</b></li><li><b>Champion design craft and organization-wide process:</b> Mentor junior designers, partner weekly with the Verizon Design System (VDS) team to identify and build forward-looking patterns, work with the accessibility team to ensure compliance in our VDS patterns, and lead design critiques to continually elevate team standards.</li><li><b>Incorporate AI into design work:</b> Use agentic and generative AI (Gemini, Claude Code, Copilot, Figma Make) strategically to make work flow better - brief creation, competitive analysis, journey mapping, prototyping, research, and more - but keep the human in the lead.</li></ul>",
         "primaryCta": {
         "label": "View product work",
