@@ -251,7 +251,7 @@ window.PORTFOLIO_CONTENT = {
       },
       "hero": {
         "headline": "Principal Experience Designer bringing systems thinking, craft, and AI fluency to complex product ecosystems.",
-        "subheadHtml": "<ul><li><b>Use research, prototyping, early testing and iteration to incrementally improve or revamp an experience.</b></li><li><b>Define a common design vision, beta test plan, and service design that balances business and customer needs.</b></li><li><b>Partner with business, developers, designers, CX, and legal from high level vision to detailed design experience across multiple channels, products and teams.</b></li><li><b>Incorporate AI into design:</b> Use agentic and generative AI (Gemini, Claude Code, Copilot, Figma Make) strategically to make work flow better - brief creation, competitive analysis, journey mapping, prototyping, research, and more - but keep the human in the lead.</li><li><b>Champion design craft, patterns and processes to elevate team and organizational standards.</b></li></ul>",        "primaryCta": {
+        "subheadHtml": "<ul><li><b>Use research, prototyping, early testing and iteration to incrementally improve or revamp an experience.</b></li><li><b>Create the end-to-end vision, and remove ambiguity to create delightful experiences for our users.</b></li><li><b>Define a common design vision, beta test plan, and service design that balances business and customer needs.</b></li><li><b>Incorporate AI into design:</b> Use agentic and generative AI (Gemini, Claude Code, Copilot, Figma Make) strategically to make work flow better - brief creation, competitive analysis, journey mapping, prototyping, research, and more - but keep the human in the lead.</li><li><b>Champion design craft, patterns and processes to elevate team and organizational standards.</b></li></ul>",        "primaryCta": {
         "label": "View product work",
           "href": "#work"
         },
@@ -261,6 +261,7 @@ window.PORTFOLIO_CONTENT = {
         "cases": [
           "research",
           "satellite-to-device",
+          "netmax",
           "fcc-labels"
         ]
       }
