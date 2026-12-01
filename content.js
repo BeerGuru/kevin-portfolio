@@ -40,6 +40,28 @@ window.PORTFOLIO_CONTENT = {
         ]
       }
     },
+    "principal-lutron": {
+      "profile": {
+        "resumeHref": "Lutron-Kevin-Trayner-resume.pdf"
+      },
+      "hero": {
+        "headline": "Principal experience designer guiding digital brand experiences end-to-end - collaborating across research, content, business, and development.",        "subhead": "",
+        "subheadHtml": "<ul><li>Define experience strategy &amp; navigate ambiguity.</li><li>Work strategically and build stakeholder consensus from high level vision through detailed experiences across multiple channels, products and teams.</li><li>Define a common design vision, journey maps, beta test plan, and service design that balances business and customer needs.</li><li>Partner with product leadership and third-party partners to launch new services.</li><li>Incorporate AI into design: Use agentic and generative AI (Gemini, Claude Code, Copilot, Figma Make) strategically to make work flow better, but keep the human in the lead.</li><li>Champion design craft, patterns and processes to elevate team and organizational standards.</li></ul>",
+        "primaryCta": {
+          "label": "View product work",
+          "href": "#work"
+        },
+        "secondaryCta": ""
+      },
+      "work": {
+        "cases": [
+          "myplan",
+          "satellite-to-device",
+          "fcc-labels",
+          "netmax"
+        ]
+      }
+    },
     "lead": {
       "profile": {
         "resumeHref": "kevin-trayner-resume-lead.pdf"
