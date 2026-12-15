@@ -287,6 +287,27 @@ window.PORTFOLIO_CONTENT = {
           "fcc-labels"
         ]
       }
+    },
+    "Yahoo": {
+      "profile": {
+        "resumeHref": "Yahoo-Kevin-Trayner-resume.pdf"
+      },
+      "hero": {
+        "headline": "Principal Experience Designer and Architect, I bridge product strategy and scalable design systems to deliver usable consistent experiences to millions of customers.",
+        "subheadHtml": "<ul><li>Led end-to-end UX implementation for FCC-mandated product labels across web, mobile, and home services, balancing strict regulatory and engineering constraints without degrading core customer journeys.</li><li>Navigate ambiguity and drive cross-functional adoption: Untangled legacy friction points to re-architect Verizon’s core mobile plans experience.</li><li>Use agentic and generative AI (Gemini, Claude Code, Copilot, Figma Make) strategically to make work flow better - brief creation, competitive analysis, journey mapping, prototyping, research, and more - but keep the human in the lead.</li><li>Champion design craft, patterns and processes to elevate team and organizational standards.</li></ul>",        
+        "primaryCta": {
+          "label": "View product work",
+          "href": "#work"
+        },
+        "secondaryCta": ""
+      },
+      "work": {
+        "cases": [
+          "fcc-labels",
+          "research",
+          "netmax"
+        ]
+      }
     }
   },
   "profile": {
