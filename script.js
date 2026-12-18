@@ -2,8 +2,7 @@ function renderHero() {
   const hero = document.getElementById('hero');
   if (!hero) return;
 
-  // subheadHtml supports HTML bullets (no edit-mode support); subhead remains
-  // escaped plain text with edit-mode support. subheadHtml takes precedence.
+  // subheadHtml supports HTML bullets; subhead remains escaped plain text.
   let subheadHtml = '';
   if (content.hero.subheadHtml) {
     subheadHtml = `<div class="hero-copy hero-copy-rich">${content.hero.subheadHtml}</div>`;

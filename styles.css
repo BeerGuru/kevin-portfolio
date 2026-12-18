@@ -397,7 +397,7 @@ h2 {
   text-decoration: none;
   border-radius: 999px;
   padding: 0.62rem 1rem;
-  font-weight: 700;
+  font-weight: 800;
   border: 1px solid transparent;
 }
 
@@ -727,7 +727,7 @@ h2 {
 .case-card a {
   margin-top: auto;
   color: var(--accent-deep);
-  font-weight: 700;
+  font-weight: 800;
   text-decoration: none;
   border-bottom: 1px solid transparent;
 }
@@ -1019,61 +1019,6 @@ body.lightbox-open {
   }
 }
 
-.edit-mode-active [data-edit] {
-  cursor: text;
-  border-radius: 4px;
-}
-
-.edit-mode-active [data-edit]:hover,
-.edit-mode-active [data-edit]:focus {
-  outline: 1px dashed var(--accent);
-  outline-offset: 2px;
-}
-
-.edit-toolbar {
-  position: fixed;
-  right: 1rem;
-  bottom: 1rem;
-  z-index: 9999;
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.6rem 0.8rem;
-  background: var(--paper);
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  box-shadow: 0 6px 20px rgba(31, 42, 47, 0.18);
-  font-family: "Space Grotesk", sans-serif;
-  font-size: 0.85rem;
-}
-
-.edit-toolbar button {
-  font-family: inherit;
-  font-size: 0.85rem;
-  font-weight: 700;
-  border-radius: 999px;
-  border: 1px solid var(--line);
-  background: #fff;
-  color: var(--ink);
-  padding: 0.4rem 0.8rem;
-  cursor: pointer;
-}
-
-.edit-toolbar button:disabled {
-  cursor: not-allowed;
-  opacity: 0.5;
-}
-
-.edit-toolbar .edit-toolbar-toggle {
-  background: var(--accent);
-  color: #fff;
-  border-color: transparent;
-}
-
-.edit-toolbar .edit-toolbar-status {
-  color: var(--muted);
-  max-width: 22ch;
-}
 
 @media (max-width: 760px) {
   .ai-phase-flow {
@@ -1191,5 +1136,233 @@ body.lightbox-open {
 
   .hero {
     padding-top: 2.4rem;
+  }
+}
+
+body {
+  --bg: #fffaf1;
+  --paper: #fffdf7;
+  --ink: #242824;
+  --muted: #62645e;
+  --accent: #0087e4;
+  --accent-deep: #397cc0;
+  --line: rgba(36, 40, 36, 0.18);
+  --mint: #b1dabd;
+  --gold: #fdcd62;
+  --header-bg: rgba(255, 250, 241, 0.94);
+  font-family: "Space Grotesk", sans-serif;
+  background: var(--bg);
+}
+
+body .page-bg {
+  background:
+    radial-gradient(circle at 12% 8%, rgba(177, 218, 189, 0.38), transparent 21rem),
+    radial-gradient(circle at 88% 16%, rgba(253, 205, 98, 0.22), transparent 18rem),
+    #fffaf1;
+}
+
+body h1,
+body h2,
+body h3,
+body .brand {
+  font-family: "Fraunces", serif;
+  color: var(--ink);
+}
+
+body h1 {
+  max-width: 22ch;
+  font-size: clamp(2.1rem, 4.76vw, 4.55rem);
+  line-height: 0.92;
+  letter-spacing: -0.055em;
+  margin-bottom: 2rem;
+}
+
+body h2 {
+  font-size: clamp(2.2rem, 4vw, 4.25rem);
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+}
+
+body .site-header {
+  border-bottom: 2px solid var(--ink);
+  border-radius: 0;
+  max-width: none;
+  padding-inline: clamp(1.25rem, 4vw, 4rem);
+}
+
+body .brand {
+  font-size: clamp(1.55rem, 2.2vw, 2.15rem);
+  font-style: italic;
+}
+
+body .main-nav {
+  gap: 1.35rem;
+}
+
+body .main-nav a,
+body .btn,
+body .section-kicker,
+body .work-label,
+body .eyebrow {
+  font-family: "Space Grotesk", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  font-size: 0.72rem;
+}
+
+body main,
+body .contact,
+body .site-footer {
+  max-width: 1320px;
+  padding-inline: clamp(1.25rem, 4vw, 4rem);
+}
+
+body .hero {
+  min-height: 34rem;
+  padding: clamp(5rem, 10vw, 9rem) 0 4rem;
+  border-bottom: 2px solid var(--ink);
+  max-width: none;
+}
+
+body .hero-copy,
+body .hero-copy-rich {
+  max-width: 62ch;
+  color: var(--ink);
+  font-size: clamp(1rem, 1.35vw, 1.22rem);
+  line-height: 1.55;
+}
+
+body .section {
+  padding: clamp(4rem, 7vw, 7rem) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+body .section-head {
+  margin-bottom: 2.5rem;
+}
+
+body .card-grid {
+  gap: 1.25rem;
+}
+
+body .case-card {
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: 1.1rem;
+  box-shadow: 7px 7px 0 var(--mint);
+  padding: 0.85rem 0.85rem 1.15rem;
+}
+
+body .case-card:nth-child(2n) {
+  box-shadow: 7px 7px 0 var(--gold);
+}
+
+body .case-card-thumb {
+  border: 1.5px solid var(--ink);
+  border-radius: 0.65rem;
+  height: 240px;
+}
+
+body .case-card a {
+  align-self: flex-start;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--ink);
+  padding: 0.55rem 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.72rem;
+}
+
+body .btn {
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: none;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+body .btn-primary,
+body .btn.btn-ghost#resume-link {
+  background: var(--gold);
+  color: var(--ink);
+}
+
+body .ai-activity-panel,
+body .leadership-grid article,
+body .profile-signal-card,
+body .testimonial-card {
+  padding: 1.35rem;
+  border: 2px solid var(--ink);
+  border-radius: 1.1rem;
+  background: var(--paper);
+  box-shadow: 6px 6px 0 var(--mint);
+}
+
+body .profile-signal-card:nth-child(2n),
+body .leadership-grid article:nth-child(2n) {
+  box-shadow: 6px 6px 0 var(--gold);
+}
+
+body .contact {
+  max-width: 1320px;
+  background: #0087e4;
+  color: #fffaf1;
+  border-radius: 1.25rem 1.25rem 0 0;
+  border: 2px solid var(--ink);
+  border-bottom: 0;
+  margin-top: 3rem;
+  padding: clamp(3rem, 7vw, 6rem) clamp(1.25rem, 4vw, 4rem);
+}
+
+body .contact h2,
+body .contact .section-kicker {
+  color: #fffaf1;
+}
+
+body .preview-banner {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  min-height: 2.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.55rem clamp(1.25rem, 4vw, 4rem);
+  background: #242824;
+  color: #fffaf1;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+}
+
+body .preview-banner a {
+  color: #fdcd62;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+@media (max-width: 760px) {
+  body h1 {
+    font-size: clamp(1.925rem, 9.8vw, 3.15rem);
+  }
+
+  body .site-header {
+    align-items: flex-start;
+  }
+
+  body .main-nav {
+    gap: 0.35rem;
+  }
+
+  body .main-nav a {
+    font-size: 0.62rem;
+  }
+
+  body .hero {
+    min-height: auto;
   }
 }

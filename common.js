@@ -35,11 +35,16 @@ if (!content || !content.profile) {
 }
 
 function urlWithVariant(href) {
-  const currentVariant = new URLSearchParams(window.location.search).get('variant');
-  if (!currentVariant) return href;
+  const currentParams = new URLSearchParams(window.location.search);
+  const currentVariant = currentParams.get('variant');
+  const preview = currentParams.get('preview');
+  if (!currentVariant && !preview) return href;
   const url = new URL(href, window.location.href);
-  if (!url.searchParams.has('variant')) {
+  if (!url.searchParams.has('variant') && currentVariant) {
     url.searchParams.set('variant', currentVariant);
+  }
+  if (!url.searchParams.has('preview') && preview) {
+    url.searchParams.set('preview', preview);
   }
   return url.toString();
 }
