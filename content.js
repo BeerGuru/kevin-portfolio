@@ -252,7 +252,7 @@ window.PORTFOLIO_CONTENT = {
       },
       "hero": {
         "headline": "Senior Product Designer, grounded in research, making complex enterprise ecosystems into clear, human-centered experiences.",
-        "subheadHtml": "<ul><li><b>Use research, prototyping, early testing and iteration to incrementally improve, then revamp our mobile plans architecture.</b> Case Study: Redesign our core mobile plans architecture from early concept through to delivery.</li><li><b>Define a common design vision, beta test plan, and service design that balances business and customer needs.</b></li><li><b>Partner with business, developers, designers, CX, and legal from high level vision to detailed design experience across multiple channels, products and teams.</b></li><li><b>Incorporate AI into design:</b> Use agentic and generative AI (Gemini, Claude Code, Copilot, Figma Make) strategically to make work flow better - brief creation, competitive analysis, journey mapping, prototyping, research, and more - but keep the human in the lead.</li><li><b>Champion design craft, patterns and processes to elevate team and organizational standards.</b></li></ul>",
+        "subheadHtml": "<ul><li><b>Redesign our core mobile plans architecture from early concept directly through to delivery:</b> Untangled legacy friction points to re-architect Verizon’s core mobile plans experience, aligning Design, Product, Engineering, and CX leaders around a unified architecture with over 75 million subscribers.</li><li><b>Define a common design vision, beta test plan, and service design that balances business and customer needs.</b></li><li><b>Create the end-to-end vision, and remove ambiguity to create delightful experiences for our users.</b></li><li><b> Use agentic and generative AI (Gemini, Claude Code, Copilot, Figma Make) strategically to make work flow better, but keep the human in the lead. </b></li><li><b>Drive design system evolution and accessibility:</b> Partner weekly with the Verizon Design System (VDS) team to identify and build forward-looking patterns, collaborating with the accessibility team to ensure compliance across VDS components and experiences.</li><li><b>Elevate team craft through mentorship and critique:</b> Mentor junior designers and lead design critiques to strengthen systems thinking, interaction quality, and shared standards across the team.</li></ul>",
         "primaryCta": {
         "label": "View product work",
           "href": "#work"
@@ -264,6 +264,28 @@ window.PORTFOLIO_CONTENT = {
           "research",
           "fcc-labels",
           "netmax"
+        ]
+      }
+    },
+    "DesignManager": {
+      "profile": {
+        "resumeHref": "CapitalOne-Kevin-Trayner-resume.pdf"
+      },
+      "hero": {
+        "headline": "Principal Experience Designer and Architect, I bridge product strategy and scalable design systems to deliver usable consistent experiences to millions of customers.",
+        "subheadHtml": "<ul><li><b>Redesign our core mobile plans architecture from early concept directly through to delivery.</b></li><li><b>Define a common design vision, beta test plan, and service design that balances business and customer needs.</b></li><li><b>Create the end-to-end vision, and remove ambiguity to create delightful experiences for our users.</b></li><li><b> Use agentic and generative AI (Gemini, Claude Code, Copilot, Figma Make) strategically to make work flow better, but keep the human in the lead. </b></li><li><b>Drive design system evolution and accessibility:</b> Partner weekly with the Verizon Design System (VDS) team to identify and build forward-looking patterns, collaborating with the accessibility team to ensure compliance across VDS components and experiences.</li><li><b>Elevate team craft through mentorship and critique:</b> Mentor junior designers and lead design critiques to strengthen systems thinking, interaction quality, and shared standards across the team.</li></ul>",        
+        "primaryCta": {
+        "label": "View product work",
+          "href": "#work"
+        },
+        "secondaryCta": ""
+      },
+      "work": {
+        "cases": [
+          "research",
+          "satellite-to-device",
+          "netmax",
+          "fcc-labels"
         ]
       }
     },
