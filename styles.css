@@ -1171,7 +1171,7 @@ body .brand {
 
 body h1 {
   max-width: 22ch;
-  font-size: clamp(2.1rem, 4.76vw, 4.55rem);
+  font-size: clamp(1.68rem, 3.808vw, 3.64rem);
   line-height: 0.92;
   letter-spacing: -0.055em;
   margin-bottom: 2rem;
@@ -1220,7 +1220,6 @@ body .site-footer {
 body .hero {
   min-height: 34rem;
   padding: clamp(5rem, 10vw, 9rem) 0 4rem;
-  border-bottom: 2px solid var(--ink);
   max-width: none;
 }
 
@@ -1235,6 +1234,10 @@ body .hero-copy-rich {
 body .section {
   padding: clamp(4rem, 7vw, 7rem) 0;
   border-bottom: 1px solid var(--line);
+}
+
+body .hero + .section {
+  padding-top: clamp(2.56rem, 5vw, 4.48rem);
 }
 
 body .section-head {
@@ -1347,7 +1350,7 @@ body .preview-banner a {
 
 @media (max-width: 760px) {
   body h1 {
-    font-size: clamp(1.925rem, 9.8vw, 3.15rem);
+    font-size: clamp(1.54rem, 7.84vw, 2.52rem);
   }
 
   body .site-header {
