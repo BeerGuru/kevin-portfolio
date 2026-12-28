@@ -439,53 +439,52 @@ window.PORTFOLIO_CONTENT = {
     "intro": "I use AI to analyze, summarize and simplify, be a knowledge repository, present different points of view, create visualizations, and just build and test stuff more quickly. Vibe coding has opened up new worlds of exploration (VS Code and Copilot now). The below illustrates examples of how I use it day to day in different phases of a project. I recognize there are many more opportunities to partner with AI - which I look forward to discovering.",
     "phases": [
       {
-        "label": "Discover",
-        "color": "purple",
-        "examples": [
-          "Use my Product Design expert Gemini Gem to evaluate value prop completeness and identify friction points.",
-          "Use Gemini to do competitive analysis and research on similar products in market. Additionally, use Gemini to summarize any in-house research. Synthesize the research into themes and opportunity areas.",
-          "Sometimes, when I need a gut check on the project — does it align with organizational goals and strategic direction — I will tap my “Ask the CEO” Gemini Gem, which leverages a Notebook LM built on our CEO’s speeches and interviews."
-        ]
-      },
-      {
-        "label": "Define",
-        "color": "green",
-        "examples": [
-          "Review product taxonomy and database in Notebook LM to see commonalities and differences with other products and where it fits in our ecosystem.",
-          "Use a vibe-coded app (VS Code + Claude) to create a draft design brief deck based on project docs and user input.",
-          "Use Gemini Gem “Simple Illustrator” to build similarly styled storyboards with consistent format.",
-          "Use a vibe-coded Claude/Figma app to create journey maps based on the current website and assessment form answers. This work is still evolving with broader team input."
-        ]
-      },
-      {
-        "label": "Design",
-        "color": "blue",
-        "examples": [
-          "Use Figma Make to create multiple conceptual designs based on a text prompt or existing screens in the design system or best-in-class examples.",
-          "Create a prototype in Figma Make from the leading design concept to share with stakeholders. Alternatively, use Gemini in Google Docs to create a slide deck using Figma screens as input.",
-          "From the leading concept, create detailed draft wireframes based on the design system library.",
-          "Quickly “spot test” the base concept prototype from Figma using usertesting.com and AI prompting to create the test script and select the audience."
-        ]
-      },
-      {
-        "label": "Develop",
-        "color": "orange",
-        "examples": [
-          "Use AI to review implementation trade-offs, identify edge cases, and help refine design details.",
-          "Use AI to suggest FAQ documentation and learning materials for customer service teams..",
-          "In the test environment, test developed designs against Figma using a vibe-coded VCA app and generate a summary of issues. This is a future path."
-        ]
-      },
-      {
-        "label": "Deploy",
-        "color": "gold",
-        "examples": [
-          "Use AI to assess launch readiness, surface risks, and summarize what to monitor after release.",
-          "Use AEM or a similar tool to test multiple variations of the experience in a production environment to optimize the experience.",
-          "Use Gemini, in a future-forward way, to compare desired outcome metrics against actual metrics for the product.",
-          "Turn performance learnings into stakeholder updates, actions, and fast follows."
-        ]
-      }
+  "label": "Discover",
+  "color": "purple",
+  "examples": [
+    "Use my Product Design Gemini Gem to assess value prop completeness and identify friction.",
+    "Use Gemini for competitive analysis, market research, and internal research summaries. Synthesize findings into themes and opportunities.",
+    "Gut-check alignment with organizational goals and strategy using my “Ask the CEO” Gemini Gem, powered by a Notebook LM of CEO speeches and interviews."
+  ]
+  },
+  {
+  "label": "Define",
+  "color": "green",
+  "examples": [
+    "Review product taxonomy in Notebook LM to identify similarities, differences, and fit within our ecosystem.",
+    "Use Gemini Gem “Simple Illustrator” to create consistently styled storyboards.",
+    "Use a vibe-coded Claude/Figma app to build journey maps from the website and assessment responses. Still evolving with team input."
+  ]
+  },
+  {
+  "label": "Design",
+  "color": "blue",
+  "examples": [
+    "Use Figma Make to explore concepts from prompts, design system screens, or best-in-class examples.",
+    "Prototype leading concepts in Figma Make for stakeholders, or use Gemini in Google Docs to build decks from Figma screens.",
+    "Develop detailed draft wireframes from the leading concept using the design system library.",
+    "Spot-test Figma prototypes via usertesting.com, using AI to draft scripts and select audiences."
+  ]
+  },
+  {
+  "label": "Develop",
+  "color": "orange",
+  "examples": [
+    "Use AI to evaluate implementation trade-offs, uncover edge cases, and refine designs.",
+    "Use AI to draft FAQs and learning materials for customer service teams.",
+    "Compare test-environment builds against Figma using a vibe-coded VCA app and summarize issues. Future capability."
+  ]
+  },
+  {
+  "label": "Deploy",
+  "color": "gold",
+  "examples": [
+    "Use AI to assess launch readiness, identify risks, and define post-release monitoring.",
+    "Use AEM or similar tools to test production variations and optimize the experience.",
+    "Explore using Gemini to compare target product outcomes against actual performance metrics.",
+    "Translate performance insights into stakeholder updates, actions, and fast follows."
+  ]
+  },
     ]
   },
   "caseStudies": {
