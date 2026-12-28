@@ -19,7 +19,7 @@ window.PORTFOLIO_CONTENT = {
     },
     "principal": {
       "profile": {
-        "resumeHref": "kevin-trayner-resume-principal.pdf"
+        "resumeHref": "assets/Resumes/kevin-trayner-resume-principal.pdf"
       },
       "hero": {
         "headline": "Senior product designer shaping intuitive digital brand experiences end-to-end - collaborating across research, content, business, and development.",
@@ -42,7 +42,7 @@ window.PORTFOLIO_CONTENT = {
     },
     "principal-lutron": {
       "profile": {
-        "resumeHref": "Lutron-Kevin-Trayner-resume.pdf"
+        "resumeHref": "assets/Resumes/Lutron-Kevin-Trayner-resume.pdf"
       },
       "hero": {
         "headline": "Principal experience designer guiding digital brand experiences end-to-end - collaborating across research, content, business, and development.",        "subhead": "",
@@ -64,7 +64,7 @@ window.PORTFOLIO_CONTENT = {
     },
     "lead": {
       "profile": {
-        "resumeHref": "kevin-trayner-resume-lead.pdf"
+        "resumeHref": "assets/Resumes/kevin-trayner-resume-lead.pdf"
       },
       "hero": {
         "headline": "Principal Product Designer grounded in research, translating complex problems into clear, human-centered experiences.",
@@ -88,7 +88,7 @@ window.PORTFOLIO_CONTENT = {
     },
     "creative": {
       "profile": {
-        "resumeHref": "kevin-trayner-resume-creative.pdf"
+        "resumeHref": "assets/Resumes/kevin-trayner-resume-creative.pdf"
       },
       "hero": {
         "headline": "Strategic Experience Designer with 20+ years leading customer and internal experiences, and still curious.",
@@ -112,7 +112,7 @@ window.PORTFOLIO_CONTENT = {
     },
     "product": {
       "profile": {
-        "resumeHref": "kevin-trayner-resume-product.pdf"
+        "resumeHref": "assets/Resumes/kevin-trayner-resume-product.pdf"
        },
       "hero": {
         "headline": "Principal Product Designer, grounded in research, simplifying complexity to make better experiences for humans.",        "subhead": "",
@@ -134,7 +134,7 @@ window.PORTFOLIO_CONTENT = {
     },
     "product2": {
       "profile": {
-        "resumeHref": "kevin-trayner-resume-product2.pdf"
+        "resumeHref": "assets/Resumes/kevin-trayner-resume-product2.pdf"
       },
       "hero": {
         "headline": "Senior Product Designer crafting north-star product strategies and scalable systems that make complex workflows simple and intuitive.",
@@ -157,7 +157,7 @@ window.PORTFOLIO_CONTENT = {
     },
     "research": {
       "profile": {
-        "resumeHref": "kevin-trayner-resume-research.pdf"
+        "resumeHref": "assets/Resumes/kevin-trayner-resume-research.pdf"
       },
       "hero": {
         "headline": "Principal Product Designer, grounded in research, making complex enterprise ecosystems into clear, human-centered experiences.",
@@ -179,7 +179,7 @@ window.PORTFOLIO_CONTENT = {
     },
     "appdesign": {
       "profile": {
-        "resumeHref": "kevin-trayner-resume-appdesign.pdf"
+        "resumeHref": "assets/Resumes/kevin-trayner-resume-appdesign.pdf"
       },
       "hero": {
         "headline": "Principal Product Designer and Experience Architect specializing in untangling complex enterprise ecosystems and shaping scalable, human-centered mobile experiences.",        "subhead": "",
@@ -202,7 +202,7 @@ window.PORTFOLIO_CONTENT = {
     },
     "staff": {
       "profile": {
-        "resumeHref": "kevin-trayner-resume-staff.pdf"
+        "resumeHref": "assets/Resumes/kevin-trayner-resume-staff.pdf"
       },
       "hero": {
         "headline": "Senior Product Designer working cross-functionally to build impactful designs that make complex workflows simple and frictionless.",
@@ -225,7 +225,7 @@ window.PORTFOLIO_CONTENT = {
     },
     "bizanalyst": {
       "profile": {
-        "resumeHref": "kevin-trayner-resume-bizanalyst.pdf"
+        "resumeHref": "assets/Resumes/kevin-trayner-resume-bizanalyst.pdf"
       },
       "hero": {
         "headline": "Senior Product Designer bridging enterprise business goals, complex systems, and intuitive design to deliver high-impact digital solutions.",
@@ -248,7 +248,7 @@ window.PORTFOLIO_CONTENT = {
     },
     "product-avis": {
       "profile": {
-        "resumeHref": "Avis-Kevin-Trayner-resume.pdf"
+        "resumeHref": "assets/Resumes/Avis-Kevin-Trayner-resume.pdf"
       },
       "hero": {
         "headline": "Senior Product Designer, grounded in research, making complex enterprise ecosystems into clear, human-centered experiences.",
@@ -269,7 +269,7 @@ window.PORTFOLIO_CONTENT = {
     },
     "DesignManager": {
       "profile": {
-        "resumeHref": "CapitalOne-Kevin-Trayner-resume.pdf"
+        "resumeHref": "assets/Resumes/CapitalOne-Kevin-Trayner-resume.pdf"
       },
       "hero": {
         "headline": "Principal Experience Designer and Architect, I bridge product strategy and scalable design systems to deliver usable consistent experiences to millions of customers.",
@@ -291,7 +291,7 @@ window.PORTFOLIO_CONTENT = {
     },
     "staff-Google": {
       "profile": {
-        "resumeHref": "Google-Kevin-Trayner-resume.pdf"
+        "resumeHref": "assets/Resumes/Google-Kevin-Trayner-resume.pdf"
       },
       "hero": {
         "headline": "Principal Experience Designer bringing systems thinking, craft, and AI fluency to complex product ecosystems.",
@@ -312,7 +312,7 @@ window.PORTFOLIO_CONTENT = {
     },
     "Yahoo": {
       "profile": {
-        "resumeHref": "Yahoo-Kevin-Trayner-resume.pdf"
+        "resumeHref": "assets/Resumes/Yahoo-Kevin-Trayner-resume.pdf"
       },
       "hero": {
         "headline": "Principal Experience Designer and Architect, I bridge product strategy and scalable design systems to deliver usable consistent experiences to millions of customers.",
@@ -335,7 +335,7 @@ window.PORTFOLIO_CONTENT = {
   "profile": {
     "name": "Kevin Trayner",
     "role": "Principal Experience Designer",
-    "resumeHref": "kevin-trayner-resume.pdf",
+    "resumeHref": "assets/Resumes/kevin-trayner-resume.pdf",
     "email": "kevinctrayner@gmail.com",
     "linkedin": "https://www.linkedin.com/in/kevin-trayner-2031333/"
   },
