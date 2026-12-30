@@ -701,7 +701,7 @@ h2 {
 .case-card h3 {
   line-height: 1.18;
   min-height: 2.5em;
-  font-size: clamp(1.25rem, 2vw, 1.65rem);
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
   letter-spacing: -0.03em;
   margin: 0;
 }
@@ -986,7 +986,7 @@ body.lightbox-open {
 .reveal {
   opacity: 0;
   transform: translateY(18px);
-  transition: opacity 0.6s ease, transform 0.6s ease;
+  transition: opacity 0.28s ease, transform 0.28s ease;
 }
 
 .reveal.is-visible {
@@ -1178,8 +1178,9 @@ body h1 {
 }
 
 body h2 {
-  font-size: clamp(2.2rem, 4vw, 4.25rem);
-  line-height: 0.98;
+  font-size: clamp(1.65rem, 3.2vw, 3rem);
+  font-weight: 600;
+  line-height: 1.05;
   letter-spacing: -0.04em;
 }
 
@@ -1208,6 +1209,14 @@ body .eyebrow {
   text-transform: uppercase;
   letter-spacing: 0.09em;
   font-size: 0.72rem;
+}
+
+body .work-label {
+  font-size: clamp(1.25rem, 2vw, 1.65rem);
+  line-height: 1.18;
+  text-transform: none;
+  letter-spacing: -0.03em;
+  font-weight: 700;
 }
 
 body main,

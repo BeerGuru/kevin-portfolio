@@ -58,7 +58,7 @@ function renderWork() {
 
   work.innerHTML = `
     <div class="work-intro-block">
-      <p class="work-label">Case studies</p>
+      <h2 data-edit="work.heading">${escapeHtml(content.work.heading)}</h2>
     </div>
     <div class="card-grid">
       ${cases
@@ -100,7 +100,6 @@ function renderAIWork() {
 
   section.innerHTML = `
     <div class="section-head ai-work-header">
-      <p class="section-kicker" data-edit="aiWork.kicker">${escapeHtml(content.aiWork.kicker)}</p>
       <h2 data-edit="aiWork.heading">${escapeHtml(content.aiWork.heading)}</h2>
       <p class="section-intro" data-edit="aiWork.intro">${escapeHtml(content.aiWork.intro)}</p>
     </div>
@@ -159,7 +158,6 @@ function renderWorkingStyle() {
 
   section.innerHTML = `
     <div class="section-head">
-      <p class="section-kicker" data-edit="workingStyle.kicker">${escapeHtml(content.workingStyle.kicker)}</p>
       <h2 data-edit="workingStyle.heading">${escapeHtml(content.workingStyle.heading)}</h2>
       <p class="section-intro" data-edit="workingStyle.intro">${escapeHtml(content.workingStyle.intro)}</p>
     </div>
@@ -299,11 +297,12 @@ function setupTestimonialsToggle() {
 
   toggle.addEventListener('click', () => {
     const isExpanded = toggle.getAttribute('aria-expanded') === 'true';
-    toggle.setAttribute('aria-expanded', String(!isExpanded));
+    const shouldExpand = !isExpanded;
+    toggle.setAttribute('aria-expanded', String(shouldExpand));
 
     const label = toggle.querySelector('.toggle-label');
     if (label) {
-      label.textContent = isExpanded ? 'Show more' : 'Show less';
+      label.textContent = shouldExpand ? 'Show less' : 'Show more';
     }
 
     articles.forEach((article, index) => {
@@ -311,11 +310,7 @@ function setupTestimonialsToggle() {
         article.hidden = false;
         return;
       }
-      if (isExpanded) {
-        article.hidden = false;
-      } else {
-        article.hidden = true;
-      }
+      article.hidden = !shouldExpand;
     });
   });
 }

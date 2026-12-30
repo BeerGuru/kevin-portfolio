@@ -369,7 +369,7 @@ window.PORTFOLIO_CONTENT = {
   },
   "work": {
     "kicker": "",
-    "heading": "",
+    "heading": "Selected Case Studies",
     "cases": [
       {
         "id": "myplan",
@@ -435,7 +435,7 @@ window.PORTFOLIO_CONTENT = {
   },
   "aiWork": {
     "kicker": "How I use AI in my work",
-    "heading": "Partnering with AI through different project phases",
+    "heading": "How I use AI across project phases",
     "intro": "I use AI to analyze, summarize and simplify, be a knowledge repository, present different points of view, create visualizations, and just build and test stuff more quickly. Vibe coding has opened up new worlds of exploration (VS Code and Copilot now). The below illustrates examples of how I use it day to day in different phases of a project. I recognize there are many more opportunities to partner with AI - which I look forward to discovering.",
     "phases": [
       {
@@ -780,8 +780,8 @@ window.PORTFOLIO_CONTENT = {
   },
   "workingStyle": {
     "kicker": "Working Style",
-    "heading": "Empathetic systems-level design leader, balancing people, product constraints, & business outcomes to align and keep teams moving.",
-    "intro": "",
+    "heading": "Empathetic, systems-level design leader",
+    "intro": "I balance people, product constraints, and business outcomes to align teams and keep work moving.",
     "profileSignals": [
       {
         "label": "Personality Profile",
@@ -861,21 +861,6 @@ window.PORTFOLIO_CONTENT = {
           {"src": "assets/design-exemplars/wireframes/Redemption journey4.png", "alt": "4. Use, Pay, Support steps in the promo redemption journey", "caption": "4. Use, Pay, Support steps in the promo redemption journey"},
         ]
       },
-       {
-        "title": "Future (North Star) state promo redemption journey map",
-        "images": [
-          {"src": "assets/design-exemplars/wireframes/Redemption journey to be.png", "alt": "The future (north star) state promo redemption journey", "caption": "The future (north star) state promo redemption journey"},
-          {"src": "assets/design-exemplars/wireframes/Redemption journey to be1.png", "alt": "1. Learn step in the future state promo redemption journey", "caption": "1. Learn step in the future state promo redemption journey"},
-          {"src": "assets/design-exemplars/wireframes/Redemption journey to be2.png", "alt": "2. Buy step in the future state promo redemption journey", "caption": "2. Buy step in the future state promo redemption journey"},
-          {"src": "assets/design-exemplars/wireframes/Redemption journey to be3.png", "alt": "3. Get step in the future state promo redemption journey", "caption": "3. Get step in the future state promo redemption journey"},
-          {"src": "assets/design-exemplars/wireframes/Redemption journey to be4.png", "alt": "4. Use, Pay, Support steps in the future state promo redemption journey", "caption": "4. Use, Pay, Support steps in the future state promo redemption journey"}, 
-          ]
-      },
-      {
-        "src": "assets/design-exemplars/wireframes/Promo taxonomy.png",
-        "alt": "Taxonomy of promo types and states for redemption of promos.",
-        "caption": "Taxonomy of promo types and states for redemption of promos. Part of the promo redemption journey project analysis."
-      }
     ]
   },
   "testimonials": [
@@ -910,7 +895,7 @@ window.PORTFOLIO_CONTENT = {
   ],
   "contact": {
     "kicker": "Contact",
-    "heading": "Building an experience? Let's make it a story worth telling.",
+    "heading": "Building an experience? Let's make it a story worth telling.",
     "emailLabel": "Email Me",
     "linkedinLabel": "LinkedIn"
   },

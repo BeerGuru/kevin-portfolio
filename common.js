@@ -143,14 +143,9 @@ function renderHeader(navBase = '') {
 }
 
 function renderContact() {
-  const kicker = document.getElementById('contact-kicker');
   const heading = document.getElementById('contact-heading');
   const links = document.getElementById('contact-links');
 
-  if (kicker) {
-    kicker.textContent = content.contact.kicker;
-    kicker.setAttribute('data-edit', 'contact.kicker');
-  }
   if (heading) {
     heading.textContent = content.contact.heading;
     heading.setAttribute('data-edit', 'contact.heading');
@@ -204,8 +199,7 @@ function setupReveal() {
   );
 
   revealedElements.forEach((el, index) => {
-    // Shorter, more staggered delay
-    el.style.transitionDelay = `${Math.min(index * 50, 200)}ms`;
+    el.style.transitionDelay = `${Math.min(index * 20, 80)}ms`;
     observer.observe(el);
   });
 }
